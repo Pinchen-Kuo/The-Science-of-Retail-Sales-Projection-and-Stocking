@@ -20,7 +20,7 @@ This project was completed collaboratively as part of the Master of Science in B
 
 ## 2. Presentation Slide
 
-[The Science of Retail Sales Projection and Stocking - slides]([https://docs.google.com/presentation/d/1LD90JZ2unVl52zg-YjtDRSX9swV7mlM_/edit?usp=sharing&ouid=108257931665332885048&rtpof=true&sd=true](https://drive.google.com/file/d/1RJ1tdbS2Bsr5bvpN3C3lqGKtiAT1aw0d/view?usp=drive_link))
+[The Science of Retail Sales Projection and Stocking - slides](https://drive.google.com/file/d/1RJ1tdbS2Bsr5bvpN3C3lqGKtiAT1aw0d/view?usp=sharing)
 
 ## 3. Project Overview
 
