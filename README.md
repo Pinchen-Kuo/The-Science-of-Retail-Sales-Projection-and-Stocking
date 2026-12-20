@@ -16,8 +16,6 @@
 
 Contributors: Parisha Patel, Ansh Gupta, Danish Azmi, Jingyao Wang, Pin-Chen Kuo, Keane Albright
 
-This project was completed collaboratively as part of the Master of Science in Business Analytics (MSBA) program.
-
 ## 2. Presentation Slide
 
 [The Science of Retail Sales Projection and Stocking - slides](https://drive.google.com/file/d/1RJ1tdbS2Bsr5bvpN3C3lqGKtiAT1aw0d/view?usp=sharing)
